@@ -1,11 +1,12 @@
-# Hi, I'm Rameshwar
+[![Rameshwar Shinde](banner.svg)](https://ram22nov.github.io)
 
 I'm a master's student in Computational Finance and Risk Management at the University of Washington,
 graduating in December 2027. Before that I studied mechanical engineering at IIT Madras and worked at
 Vantage Research, where I built mathematical models of drugs and disease.
 
-I'm looking for a quantitative research or trading internship for summer 2027. The best way to reach me
-is [LinkedIn](https://www.linkedin.com/in/rameshwar-shinde-703611223).
+I'm looking for a quantitative research or trading internship for summer 2027. My website,
+[ram22nov.github.io](https://ram22nov.github.io), shows the main results in charts. The best way to reach me is
+email: [rvshinde@uw.edu](mailto:rvshinde@uw.edu).
 
 ### Finance
 
